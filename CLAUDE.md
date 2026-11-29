@@ -16,3 +16,4 @@ Desktop voice assistant in Python: wake word, speech, face authentication, phone
 ## Workflow
 - Make one change at a time; run the test above after each.
 - Delete or move scratch files (`a.py`, `test_error*.py`) only when asked.
+- For a new project or any multi-file feature, use the `spec-first` skill before writing code. Before calling work done, use the `fresh-eyes-review` skill. Skip both for one-sentence changes.
