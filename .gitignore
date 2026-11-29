@@ -53,3 +53,15 @@ ENV/
 *.swp
 .DS_Store
 Thumbs.db
+
+# Personal data and runtime state (never commit)
+*.db
+*.sqlite
+*.sqlite3
+adaptive_memory.json
+command_history.json
+jarvis_long_term_memory.json
+face_auth_config.json
+jarvis_video_session_*.json
+engine/auth/samples/
+engine/auth/trainer/
